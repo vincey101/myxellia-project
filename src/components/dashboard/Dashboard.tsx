@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import styles from './Dashboard.module.css';
 import ReactApexChart from 'react-apexcharts';
 import type { ApexOptions } from 'apexcharts';

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import styles from './Header.module.css';
 import logo from '../../assets/logo.svg';
 import notificationIcon from '../../assets/notifications.svg';

@@ -19,7 +19,6 @@ const monthShort = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep
 const dowShort = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
 function startOfMonth(d: Date): Date { return new Date(d.getFullYear(), d.getMonth(), 1); }
-function endOfMonth(d: Date): Date { return new Date(d.getFullYear(), d.getMonth() + 1, 0); }
 function addMonths(d: Date, n: number): Date { return new Date(d.getFullYear(), d.getMonth() + n, 1); }
 function isSameDay(a: Date | null, b: Date | null): boolean { 
   return Boolean(a && b && a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate()); 
@@ -32,7 +31,6 @@ interface CalendarCell {
 
 function monthMatrix(baseDate: Date): CalendarCell[] {
   const first = startOfMonth(baseDate);
-  const last = endOfMonth(baseDate);
   const startOffset = first.getDay();
   const cells: CalendarCell[] = [];
 
