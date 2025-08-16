@@ -1,0 +1,145 @@
+.listingsContainer {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.mainListings {
+    flex: 2.2;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.sideListings {
+    flex: 1;
+}
+
+.listingCard {
+    border-radius: 12px;
+    overflow: hidden;
+    height: 280px;
+    flex: 1;
+    position: relative;
+}
+
+.slideWrapper {
+    height: 280px;
+    position: relative;
+}
+
+.slideImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.supportIcon {
+    position: absolute;
+    top: 26px;
+    /* right: -163px; */
+    left: 160px;
+    width: 60px;
+    height: 60px;
+    z-index: 2;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.slideContent {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem;
+    padding-bottom: 3rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: white;
+    z-index: 1;
+    text-align: left;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.slideContent h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Carousel Styles */
+.carousel {
+    height: 100%;
+}
+
+:global(.carousel.carousel-slider) {
+    height: 100%;
+}
+
+:global(.carousel .slide) {
+    background: none;
+}
+
+:global(.carousel .control-dots) {
+    bottom: 16px;
+    margin: 0;
+}
+
+:global(.carousel .control-dots .dot) {
+    box-shadow: none;
+    background: rgba(255, 255, 255, 0.5);
+    width: 6px;
+    height: 6px;
+    margin: 0 4px;
+}
+
+:global(.carousel .control-dots .dot.selected) {
+    background: white;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 1024px) {
+    .listingsContainer {
+        flex-direction: column;
+    }
+
+    .mainListings {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .sideListings {
+        width: 100%;
+    }
+
+    .listingCard {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .listingsContainer {
+        margin-top: 1rem;
+        gap: 1rem;
+    }
+
+    .mainListings {
+        gap: 1rem;
+    }
+
+    .listingCard {
+        height: 240px;
+    }
+}
